@@ -1,0 +1,40 @@
+client
+dev tap
+proto udp
+remote <VPN public ip> <port>
+resolv-retry infinite
+nobind
+
+# Use same ca, cert, key files
+<ca>
+-----BEGIN CERTIFICATE-----
+# from ca.crt
+-----END CERTIFICATE-----
+</ca>
+
+<cert>
+-----BEGIN CERTIFICATE-----
+#from <client-name>.crt
+-----END CERTIFICATE-----
+</cert>
+
+<key>
+-----BEGIN PRIVATE KEY-----
+#from <client-name>.key
+-----END PRIVATE KEY-----
+</key>
+
+tls-auth [inline] 1
+
+<tls-auth>
+-----BEGIN OpenVPN Static key V1-----
+#from ta.key
+-----END OpenVPN Static key V1-----
+</tls-auth>
+
+
+persist-key
+persist-tun
+remote-cert-tls server
+verb 3
+

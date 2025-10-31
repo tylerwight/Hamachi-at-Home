@@ -9,7 +9,7 @@ These are basic instructions how to to setup a VPN server on your home network t
 
 ## Steps 
 1. Get a linux server on your network. This guide uses ubuntu 24.04 server edition 
-2. Follow the `General_setup.md` guide in this repo to setup the server
+2. Follow the [general_setup.md](general_setup.md) guide in this repo to setup the server
 3. Create client opvn files for your users (info in general_setup.md) and provide them to users
 4. Users install openvpn client (V2.x, v3 will not work), then connect with opvn files
 5. While they are connected they are both part of their own LAN and now your LAN as well.

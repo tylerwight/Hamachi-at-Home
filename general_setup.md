@@ -44,7 +44,7 @@ sudo sysctl -p
 ```
 
 ## Follow rsa_setup.md instructions
-Read the `rsa_setup.md` file to create server certs and move them to: `/etc/openvpn/` You should have:  
+Read the [rsa_setup.md](rsa_setup.md) file to create server certs and move them to: `/etc/openvpn/` You should have:  
 ```
 /etc/openvpn/ca.crt
 /etc/openvpn/dh.pem
